@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial Python - Aleksito</title>
+    <style>
+        /* Aquí regresamos los colores potentes */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            padding: 20px; 
+            line-height: 1.6; 
+            color: #333;
+        }
+
+        .container { 
+            max-width: 900px; 
+            margin: 0 auto; 
+            background: white; 
+            border-radius: 20px; 
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3); 
+            overflow: hidden; 
+        }
+
+        header { 
+            background: linear-gradient(135deg, #3776ab 0%, #ffd43b 100%); 
+            color: white; 
+            padding: 40px; 
+            text-align: center; 
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .content { padding: 40px; }
+
+        .section-title {
+            color: #3776ab;
+            border-left: 5px solid #ffd43b;
+            padding-left: 15px;
+            margin: 30px 0 20px 0;
+            font-size: 1.8em;
+        }
+
+        .step { 
+            background: #f8f9fa; 
+            padding: 25px; 
+            margin-bottom: 30px; 
+            border-radius: 15px; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+
+        .step:hover { transform: translateY(-5px); }
+
+        .step h3 { color: #2c3e50; margin-bottom: 10px; }
+
+        .step img { 
+            width: 100%; 
+            border-radius: 10px; 
+            margin-top: 15px; 
+            border: 1px solid #ddd;
+            cursor: zoom-in;
+        }
+
+        .code-block { 
+            background: #282c34; 
+            color: #98c379; 
+            padding: 15px; 
+            border-radius: 8px; 
+            font-family: 'Consolas', monospace; 
+            margin: 10px 0;
+            display: block;
+        }
+
+        footer { 
+            background: #2c3e50; 
+            color: white; 
+            text-align: center; 
+            padding: 20px; 
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐍 Guía Maestra: Python & PyCharm</h1>
+            <p>Por Aleksito - Tutorial paso a paso</p>
+        </header>
+
+        <div class="content">
+            <h2 class="section-title">Fase 1: Instalación de Python</h2>
+            
+            <div class="step">
+                <h3>1. Descarga del instalador</h3>
+                <p>Entramos a la web oficial y bajamos la versión 3.14.2.</p>
+                <img src="images/Captura de pantalla 2026-02-01 154903.png">
+            </div>
+
+            <div class="step">
+                <h3>2. Proceso de Instalación</h3>
+                <p>Es vital marcar la casilla <b>"Add Python to PATH"</b> antes de darle a Install Now.</p>
+                <img src="images/Captura de pantalla 2026-02-01 164201.png">
+            </div>
+
+            <div class="step">
+                <h3>3. Verificación en CMD</h3>
+                <p>Confirmamos que el sistema reconoce a Python correctamente.</p>
+                <img src="images/Captura de pantalla 2026-02-01 164241.png">
+            </div>
+
+            <h2 class="section-title">Fase 2: Configuración de PyCharm</h2>
+
+            <div class="step">
+                <h3>4. Descarga del IDE</h3>
+                <p>Buscamos la versión Community de PyCharm en JetBrains.</p>
+                <img src="images/Captura de pantalla 2026-01-30 191532.png">
+            </div>
+
+            <div class="step">
+                <h3>5. Instalación y Ruta</h3>
+                <p>Configuramos la ubicación de los archivos en el disco duro.</p>
+                <img src="images/Captura de pantalla 2026-01-30 192132.png">
+                <img src="images/Captura de pantalla 2026-01-30 192202.png">
+            </div>
+
+            <div class="step">
+                <h3>6. Opciones de Interfaz</h3>
+                <p>Marcamos las asociaciones de archivos .py y accesos directos.</p>
+                <img src="images/Captura de pantalla 2026-01-30 192252.png">
+            </div>
+
+            <div class="step">
+                <h3>7. ¡Hola Mundo!</h3>
+                <p>Ejecutamos nuestro primer script para probar que todo sirve.</p>
+                <code class="code-block">print("Hola Mundo, desde Python")</code>
+                <img src="images/Captura de pantalla 2026-01-30 193634.png">
+            </div>
+        </div>
+
+        <footer>
+            <p>Tutorial de Python © 2026 - Aleksito Web</p>
+        </footer>
+    </div>
+</body>
+</html>
